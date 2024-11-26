@@ -7,7 +7,7 @@
 * NFR1 Usability- Eunice, Sanjida 
 * FR2 Reliability-Umar
 # Sprint 2
-**Goal:** Book search, club creation, and discussion boards. Prepare for broader features- user engagement and notifications.
+**Goal:** Book search, club creation, and discussion boards. Prepare for broader features- user engagement and notifications. Live demo 10/24/24
 * FR5 Search bar- Sara
 * FR15 Book club management- Ben
 * Discussion Board- Sanjida
