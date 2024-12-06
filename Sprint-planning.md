@@ -15,8 +15,7 @@
 
 # Sprint 3 
 * Fix all navigation issues- Eunice
-* My Books page- Sara
 * Calendar- Sanjida
-* Finalize dashboard- Eunice 
-* Voting 
+* Finalize dashboard- Sara
+* Book progress bar- Ben
 
