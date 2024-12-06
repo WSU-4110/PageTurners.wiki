@@ -1,1 +1,1 @@
-.
+Pageturners is a dynamic web application designed to connect book enthusiasts and streamline their book club experience. Whether you're looking to join a book club, track your reading progress, or find new books, Pageturners offers an intuitive platform for all your literary adventures.
